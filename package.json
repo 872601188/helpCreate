@@ -1,0 +1,23 @@
+{
+  "name": "helpcreate",
+  "version": "1.0.0",
+  "description": "知识博主内容创作助手 - 将选题转化为文章、图片和视频",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "content-creation",
+    "ai",
+    "video",
+    "article",
+    "knowledge-blogger"
+  ],
+  "author": "李老师",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/helpCreate.git"
+  }
+}
